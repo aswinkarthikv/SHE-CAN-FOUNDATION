@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About She Can Foundation — our mission, story, and values." />
+  <meta name="theme-color" content="#d4367a" />
+  <title>About | She Can Foundation</title>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+      else if (matchMedia("(prefers-color-scheme: dark)").matches)
+        document.documentElement.setAttribute("data-theme", "dark");
+      else document.documentElement.setAttribute("data-theme", "light");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="about">
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo" aria-label="She Can Foundation home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M14 7v14M10 11h8M10 17h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        She Can Foundation
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link is-active">About</a></li>
+        <li><a href="volunteer.html" class="nav-link nav-cta">Join Us</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ✅ ABOUT SECTION -->
+    <section class="page-hero" id="about">
+      <div class="container page-hero-inner reveal">
+        <p class="eyebrow">About She Can Foundation</p>
+        <h1>Our Story, Mission &amp; Heart</h1>
+        <p>Founded on the belief that every woman deserves a fair chance to learn, grow, and lead.</p>
+      </div>
+    </section>
+
+    <section class="about section">
+      <div class="container about-grid">
+        <div class="about-content reveal">
+          <h2>Who We Are</h2>
+          <p>
+            She Can Foundation is a nonprofit organization working at the grassroots level
+            to empower women and girls. We provide education, skill-building workshops,
+            mentorship programs, and safe community spaces where women can grow without
+            fear or judgment.
+          </p>
+          <p>
+            We partner with schools, local communities, and passionate volunteers who
+            share our vision of equality. Whether it is a girl learning to code for the
+            first time or a mother returning to the workforce — we walk beside her every
+            step of the way.
+          </p>
+          <ul class="feature-list">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Free skill-building workshops</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Women-led mentorship network</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Inclusive, judgment-free community</li>
+          </ul>
+        </div>
+        <div class="mission-card glass reveal delay-2">
+          <h3>Our Mission</h3>
+          <p>
+            To create fair opportunities where women and students can learn, lead, and
+            succeed — without unrealistic expectations, only genuine support and belief
+            in their potential.
+          </p>
+          <div class="mission-quote">
+            <blockquote>"She believed she could, so she did."</blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="values section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Our Values</p>
+          <h2>What Guides Everything We Do</h2>
+        </header>
+        <div class="values-grid">
+          <div class="value-card reveal delay-1">
+            <span class="value-num">01</span>
+            <h3>Empathy</h3>
+            <p>We listen first. Every woman's journey is unique and deserves respect.</p>
+          </div>
+          <div class="value-card reveal delay-2">
+            <span class="value-num">02</span>
+            <h3>Equality</h3>
+            <p>Opportunity should never depend on background, income, or gender.</p>
+          </div>
+          <div class="value-card reveal delay-3">
+            <span class="value-num">03</span>
+            <h3>Courage</h3>
+            <p>We celebrate bold dreams and the bravery it takes to pursue them.</p>
+          </div>
+          <div class="value-card reveal delay-1">
+            <span class="value-num">04</span>
+            <h3>Community</h3>
+            <p>Together we rise — no woman should ever have to stand alone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Our Journey</p>
+          <h2>Milestones That Matter</h2>
+        </header>
+        <ol class="timeline-list">
+          <li class="timeline-item reveal delay-1">
+            <span class="timeline-year">2019</span>
+            <div><h3>Foundation Born</h3><p>Started with 5 volunteers and one community workshop.</p></div>
+          </li>
+          <li class="timeline-item reveal delay-2">
+            <span class="timeline-year">2021</span>
+            <div><h3>100 Women Mentored</h3><p>Launched our first mentorship cohort across 3 cities.</p></div>
+          </li>
+          <li class="timeline-item reveal delay-3">
+            <span class="timeline-year">2024</span>
+            <div><h3>500+ Lives Changed</h3><p>Expanded programs in education, tech skills, and leadership.</p></div>
+          </li>
+          <li class="timeline-item reveal delay-1">
+            <span class="timeline-year">2026</span>
+            <div><h3>Growing Stronger</h3><p>100+ active volunteers building change every single day.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-inner reveal">
+        <h2>Want to Walk This Path With Us?</h2>
+        <p>Become a volunteer and help another woman believe in herself.</p>
+        <a href="volunteer.html" class="btn btn-light">Volunteer / Join Us</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M14 7v14M10 11h8M10 17h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          She Can Foundation
+        </a>
+        <p>Building confidence, community, and change — one woman at a time.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="volunteer.html">Join Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Connect</h4>
+        <p>hello@shecanfoundation.org</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 She Can Foundation. Web Development Internship Project.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
